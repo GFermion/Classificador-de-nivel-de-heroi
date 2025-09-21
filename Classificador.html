@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./src/styles/reset.css">
+    <link rel="stylesheet" href="./src/styles/main.css">
+
+</head>
+<body>
+
+    <img src="./src/Images/Arqueiro1.png" alt="" id="arqueiro1">
+    <img src="./src/Images/Arqueiro2.png" alt="" id="arqueiro2">
+    <img src="./src/Images/Cavaleiro1.png" alt="" id="cavaleiro1">
+    <img src="./src/Images/Cavaleiro2.png" alt="" id="cavaleiro2">
+    <img src="./src/Images/Mago1.png" alt="" id="mago1">
+    <img src="./src/Images/Mago2.png" alt="" id="mago2">
+
+    <div class="container">
+
+            <form id="heroForm">
+
+                <label for="nome">Nome do heroi: </label>
+                <input type="text" id="nome" name="nome" required placeholder="Nome"><br>
+
+                <label for="xp">Quantidade de xp: </label>
+                <input type="number" id="xp" name="xp" min="0" required placeholder="XP"><br>
+
+                <label for="classe">Classe do heroi: </label>
+                <select id="classe" name="classe">
+                    <option value="guerreiro">Guerreiro</option>
+                    <option value="mago">Mago</option>
+                    <option value="arqueiro">Arqueiro</option>
+                </select><br>
+
+                <button type="submit">Determinar Rank</button>
+
+            </form>
+
+        <div id="resultado"></div>
+
+    </div>
+
+    <audio autoplay controls loop id="background-music">
+        <source src="./src/Music/Fox Sailor - Lionheart (Official Audio)  Epic Medieval Music.MP3" type="audio/mpeg">
+    </audio>
+
+    <script src="./src/scripts/engine.js"></script>
+
+</body>
+</html>
